@@ -15,8 +15,16 @@ SC16IS750 has GPIO pins connected to prominent pins of the ESP8266:
 
 GPIO3 of the SC16IS750 is connected to a relay which can turn off power to ESP8266. 
 
+## ESP as programmer 
+
+To write an Atmega program received over WiFi into Atmega, the ESP must be connected to Atmega’s serial pins. For this to work there is a direct serial to serial connection on Uno WiFi Developer Edition. The electronic switch which connects this serial to serial is controlled with GPIO4 of the ESP8266.
+
+To reset the ATmega, to give control to the bootloader the ESP on Uno WiFi has GPIPO12 connected to ATmega reset pin.
+
 ## Straight serial connection
 
-To write an Atmega program received over WiFi into Atmega, the ESP must be connected to Atmega’s serial pins. For this to work there is a direct serial to serial connection on Uno WiFi Developer Edition. The electronic switch which connects this serial to serial is controlled with GPIO4 of the ESP8266. The pin 4 must be changed to LOW to activate the serial line. 
+The direct serial connection used for write ATmega program from ESP can be used to bypass the SC16IS750. 
 
 The same effect has a hardware patch - connecting the point TP_GPIOESP to ground. The hardware activation of the direct connection can help with serial flashing of esp firmware of seemingly 'bricked' Uno WiFi.
+
+With the serial of Atmega connected to ESP8266 it can’t be used for USB sketch uploading and Serial Monitor as it is the case with other equipment connecting to UART serial connection.
