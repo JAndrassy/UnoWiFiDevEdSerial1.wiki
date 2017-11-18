@@ -23,4 +23,4 @@ From now on always check the selected board in the right bottom corner of the ID
 
 ### Upload
 
-Before using the Upload button with your ESP sketch, first Upload the EspProxy sketch into ATmega.
+Before using the Upload button with your ESP sketch, first Upload the EspProxy sketch with '#define FLASHING` into ATmega.
