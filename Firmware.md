@@ -28,8 +28,8 @@ The WiFi Link firmware is an ESP8266 Arduino sketch developed by Arduino.org in 
 
 The corresponding library is WiFi Link and it has a standard Arduino networking API (classes Client and Server).
 
-* [Original WiFi Link firmware](https://github.com/arduino-org/arduino-firmware-wifilink)
-* [Improved WiFi Link with ATMega sketch OTA upload](https://github.com/jandrassy/arduino-firmware-wifilink/tree/ota)
+* [Original WiFi Link firmware source code](https://github.com/arduino-org/arduino-firmware-wifilink)
+* [Improved WiFi Link with ATMega sketch OTA upload option](https://github.com/jandrassy/arduino-firmware-wifilink)
 * [WiFi Link library for use with Serial1](https://github.com/jandrassy/arduino-library-wifilink)
 
 #### Uno WiFi Developer Edition factory firmware
