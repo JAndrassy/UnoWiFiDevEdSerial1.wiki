@@ -21,9 +21,4 @@ To write an Atmega program received over WiFi into Atmega, the ESP must be conne
 
 Pin GPIO4 of the ESP8266 is on Uno WiFi Dev Ed connected to an electronic switch which opens the direct serial communication between ATmega328 and ESP8266. The pin 4 must be changed to LOW to activate the serial line. 
 
-The same effect has a hardware patch - [connecting the point TP_GPIOESP to ground](doc/TP_GPIOESP_GND.jpg)
-
-![schema](doc/straightserial.jpg)
-
-The hardware activation of the direct connection can help with serial flashing of esp firmware of seemingly 'bricked' Uno WiFi.
-
+The same effect has a hardware patch - connecting the point TP_GPIOESP to ground. The hardware activation of the direct connection can help with serial flashing of esp firmware of seemingly 'bricked' Uno WiFi.
