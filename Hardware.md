@@ -34,3 +34,6 @@ The direct serial connection used for write ATmega program from ESP can be used 
 The same effect has a hardware patch - connecting the point TP_GPIOESP to ground. The hardware activation of the direct connection can help with serial flashing of esp firmware of seemingly 'bricked' Uno WiFi.
 
 With the serial of Atmega connected to ESP8266 it can’t be used for USB sketch uploading and Serial Monitor as it is the case with other equipment connecting to UART serial connection.
+
+[[/images/TP_GPIOESP_GND.jpg|TP_GPIOESP_GND.jpg]]
+
