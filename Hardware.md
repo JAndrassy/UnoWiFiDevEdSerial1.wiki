@@ -1,5 +1,11 @@
 Arduino Uno WiFi Developer Edition connects ATmega328 microcontroller to ESP8266 using additional on board UART chip SC16IS750. This additional UART is connected to Atmega as I2C device.
 
+## ESP8266 40 Mhz crystal
+
+ESP8266 on Uno WiFi has a 40 Mhz crystal. The IDE esp8266 core 2.4 has the right settings for Uno WiFi. If flashing the esp with a tool, use [esp_init_data_default.bin with 40 MHz crystal setting].(https://github.com/jandrassy/UnoWiFiDevEdSerial1/blob/master/doc/esp_init_data_UnoWiFi.bin).
+
+Consequence of the 40 Mhz crystal is a default baud rate of 115200 baud.
+
 ## I2C a.k.a. Wire a.k.a. TWI
 
 TWI uses pins A4 and A5. This pins can't be used for analog readings on Uno WiFi even if the TWI is disabled. The connection to SC16IS750 disturbs the ADC.
