@@ -1,5 +1,11 @@
 Arduino Uno WiFi Developer Edition connects ATmega328 microcontroller to ESP8266 using additional on board UART chip SC16IS750. This additional UART is connected to Atmega as I2C device.
 
+## Documentation
+
+* Eagle files: [arduino-uno-wifi-reference-design.zip](files/Arduino-UNO-WiFi-V4_AF1.zip)
+* Schematic: [arduino-uno-wifi-schematic.pdf](Arduino-UNO-WiFi-V4_AF1.pdf)
+
+
 ## ESP8266 40 Mhz crystal
 
 ESP8266 on Uno WiFi has a 40 Mhz crystal. The IDE esp8266 core 2.4 has the right settings for Uno WiFi. If flashing the esp with a tool, use [esp_init_data_default.bin with 40 MHz crystal setting].(https://github.com/jandrassy/UnoWiFiDevEdSerial1/blob/master/doc/esp_init_data_UnoWiFi.bin).
@@ -23,7 +29,7 @@ GPIO3 of the SC16IS750 is connected to a relay which can turn off power to ESP82
 
 ## ESP as programmer 
 
-To write an Atmega program received over WiFi into Atmega, the ESP must be connected to Atmega’s serial pins. For this to work there is a direct serial to serial connection on Uno WiFi Developer Edition. The electronic switch which connects this serial to serial is controlled with GPIO4 of the ESP8266.
+To write an Atmega program received over WiFi into Atmega, the ESP must be connected to Atmega's serial pins. For this to work there is a direct serial to serial connection on Uno WiFi Developer Edition. The electronic switch which connects this serial to serial is controlled with GPIO4 of the ESP8266.
 
 To reset the ATmega, to give control to the bootloader the ESP on Uno WiFi has GPIPO12 connected to ATmega reset pin.
 
@@ -33,7 +39,7 @@ The direct serial connection used for write ATmega program from ESP can be used 
 
 The same effect has a hardware patch - connecting the point TP_GPIOESP to ground. The hardware activation of the direct connection can help with serial flashing of esp firmware of seemingly 'bricked' Uno WiFi.
 
-With the serial of Atmega connected to ESP8266 it can’t be used for USB sketch uploading and Serial Monitor as it is the case with other equipment connecting to UART serial connection.
+With the serial of Atmega connected to ESP8266 it can't be used for USB sketch uploading and Serial Monitor as it is the case with other equipment connecting to UART serial connection.
 
 [[/images/TP_GPIOESP_GND.jpg|TP_GPIOESP_GND.jpg]]
 
