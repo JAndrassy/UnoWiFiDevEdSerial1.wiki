@@ -7,12 +7,6 @@ Arduino Uno WiFi Developer Edition connects ATmega328 microcontroller to ESP8266
 
 [[/images/ArduinoUNOWIFI_drawing2.jpg|ArduinoUNOWIFI_drawing2.jpg]]
 
-## ESP8266 40 MHz oscillator
-
-ESP8266 on Uno WiFi has a 40 MHz oscillator. The IDE esp8266 core 2.4 has the right settings for Uno WiFi. If flashing the esp with a tool, use [esp_init_data_default.bin with 40 MHz oscillator setting].(https://github.com/jandrassy/UnoWiFiDevEdSerial1/blob/master/doc/esp_init_data_UnoWiFi.bin).
-
-Consequence of the 40 MHz crystal is bootloader log baud rate of 115200 baud.
-
 ## I2C a.k.a. Wire a.k.a. TWI
 
 TWI uses pins A4 and A5. This pins can't be used for analog readings on Uno WiFi even if the TWI is disabled. The connection to SC16IS750 disturbs the ADC.
@@ -33,6 +27,12 @@ GPIO3 of the SC16IS750 is connected to a relay which can turn off power to ESP82
 To write an Atmega program received over WiFi into Atmega, the ESP must be connected to Atmega's serial pins. For this to work there is a direct serial to serial connection on Uno WiFi Developer Edition. The electronic switch which connects this serial to serial is controlled with GPIO4 of the ESP8266.
 
 To reset the ATmega, to give control to the bootloader the ESP on Uno WiFi has GPIPO12 connected to ATmega reset pin.
+
+## ESP8266 40 MHz oscillator
+
+ESP8266 on Uno WiFi has a 40 MHz oscillator. The IDE esp8266 core 2.4 has the right settings for Uno WiFi. If flashing the esp with a tool, use [esp_init_data_default.bin with 40 MHz oscillator setting].(https://github.com/jandrassy/UnoWiFiDevEdSerial1/blob/master/doc/esp_init_data_UnoWiFi.bin).
+
+Consequence of the 40 MHz crystal is bootloader log baud rate of 115200 baud.
 
 ## Straight serial connection
 
