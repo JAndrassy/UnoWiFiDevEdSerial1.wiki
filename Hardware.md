@@ -5,12 +5,13 @@ Arduino Uno WiFi Developer Edition connects ATmega328 microcontroller to ESP8266
 * Eagle files: [arduino-uno-wifi-reference-design.zip](files/Arduino-UNO-WiFi-V4_AF1.zip)
 * Schematic: [arduino-uno-wifi-schematic.pdf](files/Arduino-UNO-WiFi-V4_AF1.pdf)
 
+[[/images/ArduinoUNOWIFI_drawing2.jpg|ArduinoUNOWIFI_drawing2.jpg]]
 
-## ESP8266 40 Mhz crystal
+## ESP8266 40 MHz oscillator
 
-ESP8266 on Uno WiFi has a 40 Mhz crystal. The IDE esp8266 core 2.4 has the right settings for Uno WiFi. If flashing the esp with a tool, use [esp_init_data_default.bin with 40 MHz crystal setting].(https://github.com/jandrassy/UnoWiFiDevEdSerial1/blob/master/doc/esp_init_data_UnoWiFi.bin).
+ESP8266 on Uno WiFi has a 40 MHz oscillator. The IDE esp8266 core 2.4 has the right settings for Uno WiFi. If flashing the esp with a tool, use [esp_init_data_default.bin with 40 MHz oscillator setting].(https://github.com/jandrassy/UnoWiFiDevEdSerial1/blob/master/doc/esp_init_data_UnoWiFi.bin).
 
-Consequence of the 40 Mhz crystal is bootloader log baud rate of 115200 baud.
+Consequence of the 40 MHz crystal is bootloader log baud rate of 115200 baud.
 
 ## I2C a.k.a. Wire a.k.a. TWI
 
