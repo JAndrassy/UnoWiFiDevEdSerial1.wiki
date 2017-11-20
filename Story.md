@@ -7,7 +7,7 @@ The SC16IS750 library from Sandbox Electronics sends every byte immediately over
 
 The purpose of the UnoWiFiDevEd libray EspRecovery sketch is to bridge the Serial interface connected over USB to computer with the SC16IS750 interface for esp flashing tools. It can work only at 9600 baud because of the Sandbox Electronics SC16IS750 library.
 
-UnoWiFiDevEdSerial1 is a new implementation of SC16IS750 written for the Uno WiFi usage. For read and write it uses buffers optimized to the Wire library implementation buffer size. All bytes available in SC16IS750 FIFO buffer are read at once into library's buffer and the served from it. Bytes written over Serial1 are collected into a buffer and send in one I2C package if the buffer is full or flush is called. Arduino programmers are not used to call flush after last byte written, so the library calls flush if bytes are read.
+UnoWiFiDevEdSerial1 is a new implementation of SC16IS750 written for the Uno WiFi usage. For read and write it uses buffers optimized to the Wire library implementation buffer size. All bytes available in SC16IS750 FIFO buffer are read at once into library's buffer and the served from it. Bytes written over Serial1 are collected into a buffer and send in one I2C package if the buffer is full or flush is called. Most Arduino programmers not use flush after last byte written, so the library calls flush before bytes are read.
 
 UnoWiFiDevEdSerial1 sets high speed I2C frequency if begin is called with more the 57600 baud and it can work at 230400 baud.
 
