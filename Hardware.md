@@ -30,7 +30,7 @@ To reset the ATmega, to give control to the bootloader the ESP on Uno WiFi has G
 
 ## ESP8266 40 MHz oscillator
 
-ESP8266 on Uno WiFi has a 40 MHz oscillator. The IDE esp8266 core 2.4 has the right settings for Uno WiFi. The Flash Download Tool sets the value into flashed bin. If flashing the esptool, use [esp_init_data_default.bin with 40 MHz oscillator setting].(files/esp_init_data_UnoWiFi.bin).
+ESP8266 on Uno WiFi has a 40 MHz oscillator. The IDE esp8266 core 2.4 has the right settings for Uno WiFi. The Flash Download Tool sets the value into flashed bin. If flashing the esptool, use [esp_init_data_default.bin with 40 MHz oscillator setting](files/esp_init_data_UnoWiFi.bin).
 
 Consequence of the 40 MHz crystal is bootloader log baud rate of 115200 baud.
 
