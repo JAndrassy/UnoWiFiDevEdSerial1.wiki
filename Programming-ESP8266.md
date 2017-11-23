@@ -2,7 +2,7 @@ ESP8266 is supported in Arduino IDE with Arduino esp8266 core. It means that ard
 
 ### Install esp8266 packages
 
-Arduino Uno Wifi Dev Ed is supported from version 2.4 of the esp8266 core for Arduino IDE. For now, the version 2.4 is only a release candidate.
+Arduino UNO WiFi Dev Ed is supported from version 2.4 of the esp8266 core for Arduino IDE. For now, the version 2.4 is only a release candidate.
 
 To install this pre-release using boards manager, follow the [instructions](https://github.com/esp8266/Arduino#installing-with-boards-manager), with the package URL replaced with the following one:
 ```
@@ -16,10 +16,10 @@ Additionally, you can install the [Arduino ESP8266 filesystem uploader IDE plugi
 In tools menu select board options. 
 
 1. Choose Arduino from the ESP8266 section of the Boards menu. 
-2. Next choose Model Uno Wifi. 
+2. Next choose Model UNO WiFi. 
 3. Flash Size selection should be "4M (1M SPIFFS)"  
 
-From now on always check the selected board in the right bottom corner of the IDE window. For ATmega sketch it should show "Arduino Uno Wifi on ...", for the ESP sketch "Arduino, Uno WiFi, 115200, 4M (1MB SPIFFS) on...".
+From now on always check the selected board in the right bottom corner of the IDE window. For ATmega sketch it should show "Arduino UNO WiFi on ...", for the ESP sketch "Arduino, UNO WiFi, 115200, 4M (1MB SPIFFS) on...".
 
 ### Upload
 

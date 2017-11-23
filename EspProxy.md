@@ -1,6 +1,6 @@
 The EspProxy sketch from UnoWiFiDevEdSerial1 library tools replaces the EspRecovery sketch from UnoWiFiDevEd library and WiFi Link library. 
 
-On Uno WiFi you can't disconnect the ESP from ATMega and connect it to USB adapter for flashing like you do it with a module. There is an hardware option on the board, but it requires precise soldering. 
+On UNO WiFi you can't disconnect the ESP from ATMega and connect it to USB adapter for flashing like you do it with a module. There is an hardware option on the board, but it requires precise soldering. 
 
 The solution is a software bridge, a sketch in ATmega which copies bytes from USB to ESP and back.
 
