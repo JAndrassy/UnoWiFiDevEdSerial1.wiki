@@ -34,6 +34,12 @@ ESP8266 on UNO WiFi has a 40 MHz oscillator. The IDE esp8266 core 2.4 has the ri
 
 Consequence of the 40 MHz crystal is bootloader log baud rate of 115200 baud.
 
+## ESP off problem
+
+If the ESP is off it doesn't hold GPIO4 HIGH and the electronic switch on RX/TX connects the ESP directly to ATMEGA RX/TX. ESP starts on 'parasitic power' from TX and disturbs the RX/TX. ATmega sketch can not be written, avrdude reports connection error. Power cycling the board should restore the condition.
+
+If the ATmega sketch turns the ESP off in setup(), the problem persists. Solution is putting the ATmega to reset by connecting the reset pin to ground and disconnecting the reset pin from ground in the right moment when avrdude sends a safe sketch.
+
 ## Straight serial connection
 
 The direct serial connection used for write ATmega program from ESP can be used to bypass the SC16IS750. 
