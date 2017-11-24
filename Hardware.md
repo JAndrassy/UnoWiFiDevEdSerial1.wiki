@@ -50,3 +50,8 @@ With the serial of Atmega connected to ESP8266 it can't be used for USB sketch u
 
 [[/images/TP_GPIOESP_GND.jpg|TP_GPIOESP_GND.jpg]]
 
+## External antenna
+
+On board there is a small antenna connector. It is not connected from factory.
+
+Forum user aelektronikk modified his UNO WiFI to [use the externall antenna connector](https://forum.arduino.cc/index.php?topic=497229.0).
