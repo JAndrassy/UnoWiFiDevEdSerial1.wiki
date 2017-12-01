@@ -6,7 +6,7 @@ Arduino UNO WiFi Dev Ed is supported from version 2.4 of the esp8266 core for Ar
 
 To install this pre-release using boards manager, follow the [instructions](https://github.com/esp8266/Arduino#installing-with-boards-manager), with the package URL replaced with the following one:
 ```
-https://github.com/esp8266/Arduino/releases/download/2.4.0-rc1/package_esp8266com_index.json
+https://github.com/esp8266/Arduino/releases/download/2.4.0-rc2/package_esp8266com_index.json
 ```
 
 Additionally, you can install the [Arduino ESP8266 filesystem uploader IDE plugin](https://github.com/esp8266/arduino-esp8266fs-plugin#arduino-esp8266-filesystem-uploader-)
