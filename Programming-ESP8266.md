@@ -23,4 +23,10 @@ From now on always check the selected board in the right bottom corner of the ID
 
 ### Upload
 
-Before using the Upload button with your ESP sketch, first Upload the EspProxy sketch with '#define FLASHING` into ATmega.
+Before using the Upload button with your ESP sketch, first Upload the EspProxy sketch into ATmega.
+
+## Firmata with Uno WiFi
+
+Firmata is a system for accessing pins and interfaces of a microcontroller (MCU) from a computer (or other MCU). Library [FirmataMaster](https://github.com/jandrassy/FirmataMaster) is for esp8266 and enables control of an attached MCU with Firmata.
+
+Example UnoWiFiFirmata.ino from Uno WiFi Serial1 library, shows how to modify a Firmata sketch to work with Serial1 and combine it with EspProxy features to upload sketches into esp from IDE without thinking about how is it connected and without caring about flashing mode.
