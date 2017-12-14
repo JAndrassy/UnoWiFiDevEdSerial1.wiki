@@ -11,6 +11,15 @@ https://github.com/esp8266/Arduino/releases/download/2.4.0-rc2/package_esp8266co
 
 Additionally, you can install the [Arduino ESP8266 filesystem uploader IDE plugin](https://github.com/esp8266/arduino-esp8266fs-plugin#arduino-esp8266-filesystem-uploader-)
 
+### DTR and RTS
+
+Default setting in boards.txt (in esp8266 package) for the 'Arduino' boards is:
+```
+arduino-esp8266.serial.disableDTR=true
+arduino-esp8266.serial.disableRTS=true
+```
+Remove or comment this lines for convenient restarting of the board.
+
 ### Board selection
 
 In tools menu select board options. 
@@ -23,7 +32,9 @@ From now on always check the selected board in the right bottom corner of the ID
 
 ### Upload
 
-Before using the Upload button with your ESP sketch, first Upload the EspProxy sketch into ATmega.
+Before using the Upload button with your ESP sketch, first Upload the EspProxy sketch into ATmega. 
+
+The EspProxy sketch detects uploading to esp from IDE and puts the ESP into bootloader mode. If you enabled DTR and let Serial Monitor open, then after the uploading the EspProxy returns to normal mode and bridges the Serial port of esp to USB for use of Serial Monitor with Serial of the esp.
 
 ## Firmata with Uno WiFi
 
