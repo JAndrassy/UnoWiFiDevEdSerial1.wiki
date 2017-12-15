@@ -11,7 +11,7 @@ https://github.com/esp8266/Arduino/releases/download/2.4.0-rc2/package_esp8266co
 
 Additionally, you can install the [Arduino ESP8266 filesystem uploader IDE plugin](https://github.com/esp8266/arduino-esp8266fs-plugin#arduino-esp8266-filesystem-uploader-)
 
-### DTR and RTS
+### Optional boards.txt patches
 
 Default setting in boards.txt (in esp8266 package) for the 'Arduino' boards is:
 ```
@@ -19,6 +19,11 @@ arduino-esp8266.serial.disableDTR=true
 arduino-esp8266.serial.disableRTS=true
 ```
 Remove or comment this lines for convenient restarting of the board.
+
+The existing setting of extra flags for Uno WiFi overrides the default from platform.txt without defining the ESP8266 flag. It is a problem for example for Blynk library. If you plan creating an esp sketch using Blynk, change in board.txt the extra flags setting for Uno WiFi.
+```
+arduino-esp8266.menu.BoardModel.unowifideved.build.extra_flags=-DF_CRYSTAL=40000000 -DESP8266
+```
 
 ### Board selection
 
