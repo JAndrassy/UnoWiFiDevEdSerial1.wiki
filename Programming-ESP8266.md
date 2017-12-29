@@ -39,7 +39,7 @@ From now on always check the selected board in the right bottom corner of the ID
 
 Before using the Upload button with your ESP sketch, first Upload the EspProxy sketch into ATmega. 
 
-The EspProxy sketch detects uploading to esp from IDE and puts the ESP into bootloader mode. If you enabled DTR and let Serial Monitor open, then after the uploading the EspProxy returns to normal mode and bridges the Serial port of esp to USB for use of Serial Monitor with Serial of the esp.
+The EspProxy sketch detects uploading to esp from IDE and puts the ESP into bootloader mode. After the uploading the EspProxy returns to normal mode and bridges the Serial port of esp to USB for use of Serial Monitor with Serial of the esp.
 
 ## Firmata with Uno WiFi
 
