@@ -43,6 +43,6 @@ The EspProxy sketch detects uploading to esp from IDE and puts the ESP into boot
 
 ## Firmata with Uno WiFi
 
-Firmata is a system for accessing pins and interfaces of a microcontroller (MCU) from a computer (or other MCU). Library [FirmataMaster](https://github.com/jandrassy/FirmataMaster) is for esp8266 and enables control of an attached MCU with Firmata.
+Firmata is a system for accessing pins and interfaces of a microcontroller (MCU) from a computer (or other MCU). Library [FirmataMaster](https://github.com/gmag11/FirmataMaster) is for esp8266 and enables control of an attached MCU with Firmata.
 
 Example UnoWiFiFirmata.ino from Uno WiFi Serial1 library, shows how to modify a Firmata sketch to work with Serial1 and combine it with EspProxy features to upload sketches into esp from IDE without thinking about how is it connected and without caring about flashing mode.
