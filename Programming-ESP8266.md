@@ -2,16 +2,17 @@ ESP8266 is supported in Arduino IDE with Arduino esp8266 core. It means that ard
 
 ### Install esp8266 packages
 
-Arduino UNO WiFi Dev Ed is supported from version 2.4 of the esp8266 core for Arduino IDE. For now, the version 2.4 is only a release candidate.
-
-To install this pre-release using boards manager, follow the [instructions](https://github.com/esp8266/Arduino#installing-with-boards-manager), with the package URL replaced with the following one:
-```
-https://github.com/esp8266/Arduino/releases/download/2.4.0-rc2/package_esp8266com_index.json
-```
+Arduino UNO WiFi Dev Ed is supported from version 2.4 of the esp8266 core for Arduino IDE. To install it using boards manager, follow the [instructions](https://github.com/esp8266/Arduino#installing-with-boards-manager).
 
 Additionally, you can install the [Arduino ESP8266 filesystem uploader IDE plugin](https://github.com/esp8266/arduino-esp8266fs-plugin#arduino-esp8266-filesystem-uploader-)
 
-### Optional boards.txt patches
+### boards.txt patch
+
+esp8266 core 2.4 boards.txt configuration file has a bug for Uno WiFi. The line
+```
+arduino-esp8266.upload.resetmethod=ck
+```
+is missing. Add it to other `arduino-esp8266.upload` lines. Without this line you get upload error `error: unknown board: {upload.resetmethod}`.
 
 Default setting in boards.txt (in esp8266 package) for the 'Arduino' boards is:
 ```
@@ -20,20 +21,22 @@ arduino-esp8266.serial.disableRTS=true
 ```
 Remove or comment this lines for convenient restarting of the board.
 
-The existing setting of extra flags for Uno WiFi overrides the default from platform.txt without defining the ESP8266 flag. It is a problem for example for Blynk library. If you plan creating an esp sketch using Blynk, change in board.txt the extra flags setting for Uno WiFi.
-```
-arduino-esp8266.menu.BoardModel.unowifideved.build.extra_flags=-DF_CRYSTAL=40000000 -DESP8266
-```
+Location of the boards.txt on Windows is in users home folder, in a hidden folder AppData. Example `C:\Users\Duro\AppData\Local\Arduino15\packages\esp8266\hardware\esp8266\2.4.0'.
+
+For Mac location of Arduino15 folder read [this forum post](http://forum.arduino.cc/index.php?topic=520248.msg3546389).
 
 ### Board selection
 
 In tools menu select board options. 
 
 1. Choose Arduino from the ESP8266 section of the Boards menu. 
-2. Next choose Model UNO WiFi. 
-3. Flash Size selection should be "4M (1M SPIFFS)"  
+2. Next choose Model UNO WiFi.
+3. CPU frequency 80 MHz
+4. LwIP v1.4 Prebuilt
+5. Debug options: Disable and None
+6. Optimal flash size selection is "4M (1M SPIFFS)"  
 
-From now on always check the selected board in the right bottom corner of the IDE window. For ATmega sketch it should show "Arduino UNO WiFi on ...", for the ESP sketch "Arduino, UNO WiFi, 115200, 4M (1MB SPIFFS) on...".
+From now on always check the selected board in the right bottom corner of the IDE window. For ATmega sketch it should show "Arduino UNO WiFi on ...", for the ESP sketch "Arduino, UNO WiFi, 80 MHz, 4M (1MB SPIFFS), v1.4 Prebuilt, Disabled, None, 115200 on ...".
 
 ### Upload
 
