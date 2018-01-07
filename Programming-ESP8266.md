@@ -23,7 +23,7 @@ Remove or comment this lines for convenient restarting of the board.
 
 Location of the boards.txt on Windows is in users home folder, in a hidden folder AppData. Example `C:\Users\Duro\AppData\Local\Arduino15\packages\esp8266\hardware\esp8266\2.4.0'.
 
-For Mac location of Arduino15 folder read [this forum post](http://forum.arduino.cc/index.php?topic=520248.msg3546389).
+For Mac and Linux location of Arduino15 folder read [this forum post](http://forum.arduino.cc/index.php?topic=520248.msg3546389).
 
 ### Board selection
 
