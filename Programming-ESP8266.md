@@ -8,12 +8,6 @@ Additionally, you can install the [Arduino ESP8266 filesystem uploader IDE plugi
 
 ### boards.txt patch
 
-esp8266 core 2.4 boards.txt configuration file has a bug for Uno WiFi. The line
-```
-arduino-esp8266.upload.resetmethod=ck
-```
-is missing. Add it to other `arduino-esp8266.upload` lines. Without this line you get upload error `error: unknown board: {upload.resetmethod}`.
-
 Default setting in boards.txt (in esp8266 package) for the 'Arduino' boards is:
 ```
 arduino-esp8266.serial.disableDTR=true
@@ -21,7 +15,7 @@ arduino-esp8266.serial.disableRTS=true
 ```
 Remove or comment this lines for convenient restarting of the board.
 
-Location of the boards.txt on Windows is in users home folder, in a hidden folder AppData. Example `C:\Users\Duro\AppData\Local\Arduino15\packages\esp8266\hardware\esp8266\2.4.0'.
+Location of the boards.txt on Windows is in users home folder, in a hidden folder AppData. Example `C:\Users\Duro\AppData\Local\Arduino15\packages\esp8266\hardware\esp8266\2.4.1'.
 
 For Mac and Linux location of Arduino15 folder read [this forum post](http://forum.arduino.cc/index.php?topic=520248.msg3546389).
 
@@ -32,11 +26,13 @@ In tools menu select board options.
 1. Choose Arduino from the ESP8266 section of the Boards menu. 
 2. Next choose Model UNO WiFi.
 3. CPU frequency 80 MHz
-4. LwIP v1.4 Prebuilt
+4. LwIP v1.4 
 5. Debug options: Disable and None
-6. Optimal flash size selection is "4M (1M SPIFFS)"  
+6. Optimal flash size selection is "4M (1M SPIFFS)"
+7. Erase flash: Sketch only (recommended)  
+8. Upload speed: 115200 baud to match setting in EspProxy
 
-From now on always check the selected board in the right bottom corner of the IDE window. For ATmega sketch it should show "Arduino UNO WiFi on ...", for the ESP sketch "Arduino, UNO WiFi, 80 MHz, 4M (1MB SPIFFS), v1.4 Prebuilt, Disabled, None, 115200 on ...".
+From now on always check the selected board in the right bottom corner of the IDE window. For ATmega sketch it should show "Arduino UNO WiFi on ...", for the ESP sketch "Arduino, UNO WiFi, 80 MHz, 4M (1MB SPIFFS), v1.4 , Disabled, None, 115200 on ...".
 
 ### Upload
 
