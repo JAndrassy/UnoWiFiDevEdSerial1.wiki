@@ -19,20 +19,21 @@ Location of the boards.txt on Windows is in users home folder, in a hidden folde
 
 For Mac and Linux location of Arduino15 folder read [this forum post](http://forum.arduino.cc/index.php?topic=520248.msg3546389).
 
-### Board selection
+### Board selection and options
 
-In tools menu select board options. 
+In tools menu select board options. For Uno WiFi choose `Arduino` from the ESP8266 section of the Boards menu and next choose Model `UNO WiFi`.
 
-1. Choose Arduino from the ESP8266 section of the Boards menu. 
-2. Next choose Model UNO WiFi.
-3. CPU frequency 80 MHz
-4. LwIP v1.4 
-5. Debug options: Disable and None
-6. Optimal flash size selection is "4M (1M SPIFFS)"
-7. Erase flash: Sketch only (recommended)  
-8. Upload speed: 115200 baud to match setting in EspProxy
+esp8266 usage options:
+- CPU frequency option - recommended 80 MHz; 160 MHz produces more heat and has a higher power consumption
+- LwIP version - recommended v1.4; with 2.0 LwIP the Atmega sketch OTA upload fails, which indicates instability  
+- Debug options: Disable and None; Serial output can be used with EspProxy to debug libraries used by esp sketch 
+- Optimal flash size selection is "4M (1M SPIFFS)"
+- Erase flash: "Sketch only" recommended; choose "All flash content" after changing LwIP or SDK*  
+- Upload speed: 115200 baud to match setting in EspProxy
 
 From now on always check the selected board in the right bottom corner of the IDE window. For ATmega sketch it should show "Arduino UNO WiFi on ...", for the ESP sketch "Arduino, UNO WiFi, 80 MHz, 4M (1MB SPIFFS), v1.4 , Disabled, None, 115200 on ...".
+
+"Erase flash" option is new in esp8266 Arduino package 2.4.1. To preserve SPIFFS and WiFi credentials use option "Sketch only". If changing from prebuild firmware, changing LwIP option or after a new version of esp8266 Arduino core package use "All flash content" to erase all parameters set be Espressif SDK. Erasing all flash content content can help if you experience WiFi connection stability issues.
 
 ### Upload
 
