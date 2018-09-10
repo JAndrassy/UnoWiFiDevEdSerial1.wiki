@@ -40,6 +40,10 @@ If the ESP is off it doesn't hold GPIO4 HIGH and the electronic switch on RX/TX 
 
 If the ATmega sketch turns the ESP off in setup(), the problem persists. Solution is putting the ATmega to reset by connecting the reset pin to ground and disconnecting the reset pin from ground in the right moment when avrdude sends a safe sketch.
 
+## ESP io 2 problem
+
+Pin 2 is one of the boot configuration pins. According to esp8266 PCB design guidelines this pin can be left floating, but at boot it is checked for state LOW. And with a long trace and a soldering point on Uno WiFi it can happen that it is LOW. The esp8266 then doesn't boot to firmware.
+
 ## Straight serial connection
 
 The direct serial connection used for write ATmega program from ESP can be used to bypass the SC16IS750. 
